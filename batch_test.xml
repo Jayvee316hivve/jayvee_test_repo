@@ -1,0 +1,111 @@
+<prj:Projects xmlns:prj="urn:schemas-vvimpacttracker-com:BI:1.0:projects" xmlns:ro="urn:schemas-vvimpacttracker-com:BI:1.0:researchoutputs" xmlns:aty="urn:schemas-vvimpacttracker-com:BI:1.0:activities">
+<prj:Project id="CA538">
+<prj:Name>
+<![CDATA[ A Situation-Aware Information Infrastructure ]]>
+</prj:Name>
+<prj:Description>
+<![CDATA[ Describe your project here ]]>
+</prj:Description>
+<prj:Reference>ES/N003462/1</prj:Reference>
+<!-- PP = Proposed Future Project, CP = Current Project, HP = Historical Project -->
+<prj:ProjectStage>PP</prj:ProjectStage>
+<!-- 0, 20, 40, 60, 80, 100, empty = Not Applicable -->
+<prj:ProjectStatus>20</prj:ProjectStatus>
+<prj:StartDate>2024-06-27T00:00:00Z</prj:StartDate>
+<prj:EndDate>2024-06-30T00:00:00Z</prj:EndDate>
+<prj:Owner>
+<prj:Name>Mr John Doe</prj:Name>
+<prj:Email>john@vertigoventures.com</prj:Email>
+</prj:Owner>
+<prj:PrimaryInvestigator>
+<prj:Name>Ms Jane Doe</prj:Name>
+<prj:Email>jane@vertigoventures.com</prj:Email>
+<prj:OrcidId>8004-3994-1369-5711</prj:OrcidId>
+</prj:PrimaryInvestigator>
+<prj:Funding>
+<prj:Agency country="GB">EPSRC</prj:Agency>
+<prj:Amount currency="GBP">758299</prj:Amount>
+<prj:FundingScheme>Funding Scheme</prj:FundingScheme>
+<prj:StartDate>2015-02-01T00:00:00Z</prj:StartDate>
+<prj:EndDate>2017-12-31T00:00:00Z</prj:EndDate>
+</prj:Funding>
+<prj:LeadOrganisation>hivve</prj:LeadOrganisation>
+<prj:Organisations>
+<prj:Organisation>Academy for Justice Commissioning</prj:Organisation>
+<prj:Organisation>Airports Commission</prj:Organisation>
+</prj:Organisations>
+<!-- For AU/HK/UK Clients Only -->
+<!-- 2 Digit Fields of Research (FoR) Codes/Unit of Assessment -->
+<prj:UoaCodes>
+<prj:UoaCode>31</prj:UoaCode>
+<prj:UoaCode>34</prj:UoaCode>
+</prj:UoaCodes>
+<!-- For AU/NZ Clients Only -->
+<!-- Fields of Research (FoR) Codes -->
+<prj:ForCodes>
+<prj:ForCode>3001</prj:ForCode>
+<prj:ForCode>3002</prj:ForCode>
+</prj:ForCodes>
+<!-- For AU/NZ Clients Only -->
+<!-- Socio-Economic Objective (SEO) Codes -->
+<prj:SeoCodes>
+<prj:SeoCode>100101</prj:SeoCode>
+<prj:SeoCode>100103</prj:SeoCode>
+</prj:SeoCodes>
+<ro:ResearchOutputs>
+<ro:ResearchOutput>
+<ro:PublicationDate>2016-05-04T00:00:00Z</ro:PublicationDate>
+<ro:Title>
+<![CDATA[ your research output title here ]]>
+</ro:Title>
+<ro:Link>10.1371/journal.pone.0134947</ro:Link>
+<ro:Guid>http://intranet/infoserv/cgi-bin/ResearchOutcomes/view.asp?id=51711</ro:Guid>
+<ro:Description>
+<![CDATA[ Describe your research output here ]]>
+</ro:Description>
+<ro:Authors>
+<ro:Author>John Doe</ro:Author>
+<ro:Author>Jane Doe</ro:Author>
+</ro:Authors>
+<ro:OutputType>Annotation</ro:OutputType>
+</ro:ResearchOutput>
+</ro:ResearchOutputs>
+<aty:Activities>
+<aty:Activity id="23A89" project="CA538">
+<aty:Name>Stakeholder Conference</aty:Name>
+<aty:Type>Conference</aty:Type>
+<aty:StartDate>2017-05-04T00:00:00Z</aty:StartDate>
+<aty:EndDate>2017-05-04T00:00:00Z</aty:EndDate>
+<aty:Description>
+<![CDATA[ Describe your activity here ]]>
+</aty:Description>
+<aty:Place>GB</aty:Place>
+<aty:Owner>
+<aty:Name>John Doe</aty:Name>
+<aty:Email>john@vertigoventures.com</aty:Email>
+</aty:Owner>
+<aty:Resources>
+<aty:Resource code="GBP" value="100">
+<aty:Name>Catering</aty:Name>
+</aty:Resource>
+<aty:Resource code="GBP" value="100">
+<aty:Name>Facilitator</aty:Name>
+</aty:Resource>
+</aty:Resources>
+<aty:Collaborators>
+<aty:Collaborator>
+<aty:Name>John Smith</aty:Name>
+<aty:Email>john.smith@iamnumber4.com</aty:Email>
+<aty:OrcidId>0000-0001-1234-0000</aty:OrcidId>
+<aty:Department>Engineering</aty:Department>
+<aty:Organisation>IamNumberFour Foundation</aty:Organisation>
+</aty:Collaborator>
+</aty:Collaborators>
+<aty:Contributions>
+<aty:Contribution type="Financial" code="GBP">100</aty:Contribution>
+<aty:Contribution type="InKind" code="USD">100</aty:Contribution>
+</aty:Contributions>
+</aty:Activity>
+</aty:Activities>
+</prj:Project>
+</prj:Projects>
